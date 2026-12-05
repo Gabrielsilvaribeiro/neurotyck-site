@@ -1,0 +1,23 @@
+{
+  "corte": {
+    "name": "Corte clássico",
+    "description": "Visual renovado e acabamento impecável.",
+    "duration": 30,
+    "price": 45,
+    "icon": "✂"
+  },
+  "barba": {
+    "name": "Barba & acabamento",
+    "description": "Contornos precisos e cuidado nos detalhes.",
+    "duration": 30,
+    "price": 35,
+    "icon": "◈"
+  },
+  "combo": {
+    "name": "Corte + barba",
+    "description": "O pacote completo para elevar seu estilo.",
+    "duration": 60,
+    "price": 70,
+    "icon": "★"
+  }
+}
