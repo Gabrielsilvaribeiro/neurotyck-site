@@ -1,0 +1,23 @@
+# Dados e segredos nunca devem ir para o repositório
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.pem
+*.key
+*.p12
+*.pfx
+*.bak
+*.dump
+*.zip
+data/
+__pycache__/
+.pytest_cache/
+.venv/
+.git/
+*.pyc
