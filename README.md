@@ -1,21 +1,23 @@
-# CorteAgenda PRO
+# AgendaLiora PRO — versão 1.4
 
-Sistema de agendamentos para **uma barbearia**, com múltiplos barbeiros, horários independentes, remarcação/cancelamento e painel administrativo.
+**Estado:** migração do site em andamento; o código principal **ainda não foi enviado**. Este repositório ainda é **público**. Não o conecte ao Render nem utilize para agendamentos reais neste estado.
 
-## Estado deste repositório
+A AgendaLiora PRO é uma solução de agendamentos por estabelecimento, com vários profissionais, escalas, remarcações, painel de gerenciamento, catálogo de serviços editável e personalização da identidade do negócio.
 
-**Preparação para migração — código completo ainda não enviado.**
+O pacote de referência mais atualizado é `AgendaLiora_PRO_v1_4_CONFIGURAR_SITE.zip`, sucessor da base de segurança CorteAgenda v5.4 (o projeto foi renomeado, e a numeração comercial reiniciou em v1.0).
 
-A base de referência é a versão **CorteAgenda PRO v5.4**, auditada localmente, com 53 testes automatizados aprovados na revisão anterior. Essa contagem não significa que a implantação em produção esteja validada.
+## Validação da base local
 
-Este repositório foi reaproveitado por autorização do proprietário. O nome histórico `neurotyck-site` permanece até uma possível renomeação no GitHub.
+Em 5 de dezembro de 2026, **97 testes automatizados passaram** na versão 1.4 extraída do pacote original. Isso não substitui testes de navegador, hospedagem, backups, LGPD nem uma auditoria de segurança de produção.
 
-### Para concluir a migração
+## Estado da migração
 
-1. Importar os arquivos do pacote `CorteAgenda_PRO_v5_4_AUDITADO.zip` para a raiz deste repositório (não enviar o ZIP contendo dados ou segredos por engano).
-2. Verificar se não existem `.env` real, chaves privadas, senhas, bancos `.db`, backups ou dados pessoais nos arquivos staged.
-3. Rodar os testes (`python -m pytest -q`) e o verificador de pré-publicação contidos no pacote.
-4. **Tornar o repositório privado** se desejar restringir o acesso ao código: atualmente ele é **público**.
-5. Configurar uma hospedagem HTTPS e um disco persistente para SQLite; validar credenciais de produção e backups externos antes de aceitar agendamentos reais.
+- [x] Repositório `neurotyck-site` autorizado para reaproveitamento.
+- [x] Identificação corrigida para **AgendaLiora PRO**, documentação e arquivos básicos de projeto.
+- [x] `.gitignore` bloqueia bancos, arquivos de ambiente, chaves e backups.
+- [ ] Tornar repositório **privado** no GitHub (atualmente público).
+- [ ] Enviar o código completo, os templates, testes e os recursos visuais do ZIP verificado.
+- [ ] Executar CI com todos os arquivos no GitHub.
+- [ ] Hospedar com HTTPS, persistência e backups externos, após revisar os custos.
 
-**Importante:** esta configuração não publica o site, não cria um serviço no Render e não ativa cobrança. Não apontar uma hospedagem para este repositório enquanto a migração do código não for concluída.
+**Não há site publicado e não foi ativada nenhuma cobrança.**
